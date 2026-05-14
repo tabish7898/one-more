@@ -23,16 +23,17 @@ export default defineConfig(({ mode }) => {
 
     server: {
       hmr: process.env.DISABLE_HMR !== 'true',
-      watch:
-        process.env.DISABLE_HMR === 'true'
-          ? null
-          : {},
+      watch: process.env.DISABLE_HMR === 'true' ? null : {},
 
-      allowedHosts: true
+      allowedHosts: [
+        "one-more-production-1da5.up.railway.app"
+      ]
     },
 
     preview: {
-      allowedHosts: true
+      allowedHosts: [
+        "one-more-production-1da5.up.railway.app"
+      ]
     }
   };
 });
